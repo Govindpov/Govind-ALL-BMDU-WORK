@@ -1,0 +1,179 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet"  href="./style.css"/>
+  <style>
+    .profile-header {
+      background: url('https://via.placeholder.com/600x150') no-repeat center center;
+      background-size: cover;
+      color: #fff;
+      padding: 30px 20px 20px;
+      text-shadow: 1px 1px 2px #000;
+      background-color: #623c28;
+    }
+
+    .vip-badge {
+      background-color: gold;
+      color: #000;
+      padding: 2px 8px;
+      font-size: 12px;
+      border-radius: 10px;
+      margin-left: 10px;
+    }
+
+    
+  </style>
+</head>
+<body class="details">
+
+<!-- Profile Header -->
+<div class="profile-header text-white mb-3 ">
+  <img src="./content-image/c0a6168c-9205-489d-a747-11e13e2742d1 copy.jpg" width="50px" height="50px" class="rounded-circle">
+  <h5 class="mb-1 mt-2">COHIBA</h5>
+  <small>ID: <strong id="userId">Loading...</strong> <span class="vip-badge">VIP</span></small>
+</div>
+
+<!-- Stats Row -->
+<div class="container mt-n3 text-center">
+  <div class="row g-3">
+    <div class="col-4">
+      <div class="stats-box">
+        <strong id="balance">--</strong><br>
+        <small>Balance</small>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="stats-box">
+        <strong id="recharge">--</strong><br>
+        <small>Recharge</small>
+      </div>
+    </div>
+    <div class="col-4">
+      <div class="stats-box">
+        <strong id="income">--</strong><br>
+        <small>Total Income</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Settings List -->
+<div class="container mt-4 settings-list">
+  <ul class="list-group shadow-sm rounded" id="settingsList">
+    <!-- Dynamic list items will be injected here -->
+  </ul>
+</div>
+
+<!-- Bottom Navigation -->
+<div class="bottom-nav fixed-bottom d-flex justify-content-around py-2 px-4 bg-white border-top">
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-house-door-fill"></i><br>Home
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-share-fill"></i><br>Share
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-people-fill"></i><br>Team
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-person-circle"></i><br>My
+  </a>
+</div>
+
+<script>
+window.onload = function () {
+  const userData = {
+    id: "7828119862",
+    balance: "₹1,240.00",
+    recharge: "₹500.00",
+    income: "₹2,340.00"
+  };
+
+  const settingsItems = [
+    { icon: "bi-phone", label: "Devices" },
+    { icon: "bi-person-circle", label: "Personal Information" },
+    { icon: "bi-currency-rupee", label: "Income Details" },
+    { icon: "bi-info-circle", label: "About Us" },
+    { icon: "bi-bank", label: "Withdrawal Details" },
+    { icon: "bi-credit-card", label: "Recharge Details" },
+    { icon: "bi-download", label: "Download" }
+  ];
+
+  document.getElementById("userId").innerText = userData.id;
+  document.getElementById("balance").innerText = userData.balance;
+  document.getElementById("recharge").innerText = userData.recharge;
+  document.getElementById("income").innerText = userData.income;
+
+  const listContainer = document.getElementById("settingsList");
+
+  settingsItems.forEach((item, index) => {
+    const li = document.createElement("li");
+    li.className = "list-group-item";
+
+    const detailId = `detail-${index}`;
+    const chevronId = `chevron-${index}`;
+
+    li.innerHTML = `
+      <div class="d-flex justify-content-between align-items-center w-100">
+        <span><i class="bi ${item.icon} me-2"></i>${item.label}</span>
+        <i class="bi bi-chevron-right chevron-icon" id="${chevronId}" onclick="toggleDetail('${detailId}', '${chevronId}', '${item.label}')"></i>
+      </div>
+      <div class="detail-content" id="${detailId}"></div>
+    `;
+
+    listContainer.appendChild(li);
+  });
+};
+function toggleDetail(contentId, chevronId, label) {
+  const allContents = document.querySelectorAll('.detail-content');
+  const allChevrons = document.querySelectorAll('.chevron-icon');
+
+  // Close all details
+  allContents.forEach(div => div.style.display = "none");
+  allChevrons.forEach(icon => icon.classList.remove("rotate"));
+
+  const content = document.getElementById(contentId);
+  const chevron = document.getElementById(chevronId);
+
+  // If current was not already open, open it
+  if (content.style.display !== "block") {
+    content.innerHTML = getDetailsByLabel(label);
+    content.style.display = "block";
+    chevron.classList.add("rotate");
+  }
+}
+
+function getDetailsByLabel(label) {
+  switch(label) {
+    case "Devices":
+      return "Connected devices: iPhone 14, MacBook, iPad Pro.";
+    case "Personal Information":
+      return "Name: John Doe<br>Email: john@example.com";
+    case "Income Details":
+      return "Total Income: ₹2,340.00<br>Pending: ₹500.00";
+    case "About Us":
+      return "COHIBA is a premium user rewards platform.";
+    case "Withdrawal Details":
+      return "Last withdrawal: ₹1,000.00 on 5th Aug 2025.";
+    case "Recharge Details":
+      return "You recharged ₹500.00 on 1st Aug 2025.";
+    case "Download":
+      return "Download your reports from the download section.";
+    default:
+      return "No details found.";
+  }
+}
+</script>
+
+</body>
+</html>

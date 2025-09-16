@@ -1,0 +1,13 @@
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+ 
+ 
+ .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.09);
+            box-shadow: 0 12px 24px rgba(165, 110, 231, 0.2);
+        }

@@ -1,0 +1,140 @@
+  * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Outfit', sans-serif;
+      background: hsl(0, 0%, 100%);
+      color: #fff;
+    }
+
+    .gold-404 {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      z-index: 1;
+    }
+
+    .dust {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 30% 30%, #f5c54233 10%, transparent 70%),
+                  radial-gradient(circle at 70% 60%, #ffe57f1c 10%, transparent 70%),
+                  radial-gradient(circle at 50% 50%, #fcd25344 15%, transparent 80%);
+      filter: blur(120px);
+      animation: moveDust 30s ease-in-out infinite;
+      z-index: 0;
+      opacity: 0.08;
+    }
+
+    @keyframes moveDust {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-3%, -5%); }
+    }
+
+    .gold-glass {
+      padding: 2.5rem 3rem;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-radius: 24px;
+      z-index: 2;
+      animation: floatUp 6s ease-in-out infinite;
+    }
+
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .emoji {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .gold-title {
+      font-size: clamp(3rem, 10vw, 5rem);
+      font-weight: 900;
+      color: white;
+      background: linear-gradient(145deg, #222, #000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 5px rgba(226, 32, 15, 0.888);
+      margin-bottom: 0.5rem;
+    }
+
+    .gold-sub {
+      font-size: 1.25rem;
+      color: #eee;
+      margin-bottom: 2rem;
+    }
+
+    .gold-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #fcd253, #ffb200);
+      color: #000;
+      font-weight: 600;
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+      border-radius: 40px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 12px rgba(255, 193, 7, 0.4);
+      transition: all 0.3s ease-in-out;
+      text-decoration: none;
+    }
+
+    .gold-btn::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 200%;
+      height: 200%;
+      background: rgba(255, 255, 255, 0.15);
+      transform: translate(-50%, -50%) scale(0);
+      border-radius: 50%;
+      transition: transform 0.4s ease;
+    }
+
+    .gold-btn:hover::after {
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .gold-btn:hover {
+      box-shadow: 0 0 20px rgba(255, 94, 7, 0.6);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 576px) {
+      .gold-glass {
+        padding: 2rem 1.5rem;
+      }
+
+      .gold-title {
+        font-size: 3.5rem;
+      }
+
+      .gold-sub {
+        font-size: 1.05rem;
+      }
+
+      .emoji {
+        font-size: 2.2rem;
+      }
+    }

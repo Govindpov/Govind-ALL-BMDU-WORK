@@ -1,0 +1,341 @@
+*{
+  box-sizing: border-box;
+  
+  
+  
+}
+.hero-section {
+    
+      
+      width: 100%;
+       background-image: linear-gradient(rgba(0,0,0,0.5)),url("../Assets/content-image/Rectangle\ 24443.jpg" );
+                
+                
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                position: relative;
+                height: 100vh;
+                width: 100%;
+                align-items: center;
+                text-align: center;
+                display: flex;
+                justify-content: center;
+                
+                
+                
+} 
+.h1text-size{
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+   
+    
+}
+ @media (max-width: 780px) {
+      .h1text-size {
+        font-size: 2.7rem;
+        
+      }
+    }
+     @media (max-width: 780px) {
+      .smallTextSize {
+         font-size: 1.7rem;
+      }
+    }
+ 
+ @media (max-width: 313px) {
+      .h1text-size {
+        font-size: 2.3rem;
+        
+      }
+    }
+     @media (max-width: 313px) {
+      .smallTextSize {
+         font-size: 1.1rem;
+      }
+    }
+ @media (max-width: 269px) {
+      .h1text-size {
+        font-size: 1.3rem;
+        
+      }
+    }
+     @media (max-width: 269px) {
+      .smallTextSize {
+         font-size: 1rem;
+      }
+    }
+     @media (max-width: 249px) {
+      .btn-custom {
+         font-size: 1rem;
+      }
+    }
+     @media (max-width: 249px) {
+      .smallTextSize {
+         font-size: 0.7rem;
+      }
+    }
+     @media (max-width: 249px) {
+      .btn-custom {
+         font-size: 0.6rem;
+      }
+    }
+ 
+.h2text-size{
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 150%;
+    
+}
+.h3blue{
+    color:#007bff ;
+    font-size: 1.2rem;
+}
+.h4{
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+.h4text-size{
+    font-size: 2.3rem;
+     font-weight: 700;
+     line-height:100% ;
+}
+.h5text-size{
+    
+    font-size: 1.4rem;
+}
+.h6text-size{
+    font-size: 2.2rem;
+     font-weight: 700;
+     line-height:100% ;
+}
+
+p.smallTextSize {
+    font-size: 2rem;
+    margin-top: 20px;
+    color: white;
+}
+p.text-muted{
+    font-size: 1.6rem;
+    margin-top: 20px;
+    color: white; 
+}
+
+.btn-custom{
+    font-size: 1.2rem;
+    margin-top: 10px;
+    padding: 10px 10px 10px 10px;
+    background: linear-gradient( #f7f7f7);
+    color: black;
+    font-weight: 400;
+    border-radius: 40px;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+   
+    
+    
+    
+
+}
+.btn-Connect{
+    font-size: 1.6rem;
+    margin-top: 10px;
+    padding: 20px 20px 20px 30px;
+    background: linear-gradient( #143a86);
+    color: white;
+    font-weight: 600;
+    border-radius: 40px;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+    justify-content: center;
+    
+
+}
+.btn-service{
+     border-radius: 40px;
+     border: 2px solid  #073995;
+     color: #073995;
+     background-color: white;
+     font-size: 1.8rem;
+     font-weight: 500;
+
+
+}
+
+
+p.section-third{
+     font-size: 1.58rem;
+    margin-top: 20px;
+    
+}
+.card{
+   box-shadow: 0 6px 6px rgba(0, 0, 0, 0.3);
+   
+}
+
+ .role-card {
+      
+      
+      padding: 20px;
+      padding-bottom: 30px;
+      
+    }
+
+    .role-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .role-title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .role-desc {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .col-md-4, .col-md-8 {
+        flex: 100%;
+        max-width: 100%;
+      }
+    }
+    .small-image1{
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        
+    }
+     
+     .overlay-div{
+      position: absolute;
+      top:77%;
+      left:35%;
+
+    }
+     .overlay-image{
+      position: absolute;
+      top:8%;
+      left: 20%;
+    }
+    .wrapper{
+      position: relative;
+    }
+    .view-all{
+      position: absolute;
+      top: 150%;
+      
+      
+   
+    
+    }
+    /* Testimonial box */
+.testimonial-box {
+  flex: 1 1 300px;
+  max-width: 480px;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+  @media (max-width: 768px){
+      .testimonial-box{
+        flex-direction: column;
+        align-items: center;
+      }
+      }
+  @media (max-width: 991px){
+      .first-card{
+      margin-top: auto;
+      }
+      }
+      .testimonial-card{
+        width: 90%;
+        max-width: 400px;
+      }
+       .stars {
+            color: #ffc107;
+            font-size: 20px;
+        }
+
+        .profile-img {
+            width: 40px !important;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+         .images img {
+            width: 40px;
+            height: auto;
+            margin-right: 10px;
+        }
+         .accordion-button::after {
+    display: none;
+  }
+
+  .faq-toggle::before {
+    content: '+';
+    font-size: 1.5rem;
+    float: right;
+  }
+
+  .accordion-button[aria-expanded="true"] .faq-toggle::before {
+    content: '–'; /* Minus when expanded */
+  }
+
+  .accordion-button {
+    font-weight: 500;
+    font-size: 1.1rem;
+    /* background-color: transparent; */
+    border: none;
+    box-shadow: none;
+    padding-left: 0;
+    padding-right: 0;
+    color: #000 !important;
+    background-color: white !important;
+  }
+  
+  .rounded-circle{
+    width: 8px; 
+    height: 8px;
+  }
+
+  .accordion-body {
+    padding-left: 0;
+    padding-right: 0;
+    color: #6c757d;
+    font-size: 0.95rem;
+  }
+
+  .accordion-item {
+    border: none;
+    /* border-bottom: 1px solid #dee2e6; */
+    margin-bottom: 0.5rem;
+  }
+
+  h2.faq-title {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+  }
+
+  .accordion-button{
+    outline: none;
+    border: none;
+    box-shadow: none !important;
+  }
+
+  
+       

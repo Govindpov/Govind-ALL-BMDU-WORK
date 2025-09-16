@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shipping & Return Policy</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Google Font: Outfit -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"  href="./style.css"/>
+</head>
+<body>
+
+  <!-- Gold glow background -->
+  <div class="gold-glow-bg"></div>
+
+  <!-- Policy content -->
+  <section class="container py-5 position-relative z-1">
+    <div class="text-center policy-header mb-5">
+      <h1  class="fw-bold">Shipping & Return Policy 🚚</h1>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">1. Shipping Times</h2>
+          <p class="fs-5">
+            We aim to process and ship all orders within 1–3 business days. Estimated delivery timeframes range from 3–10 business days depending on your location and the shipping method selected during checkout.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">2. Shipping Charges</h2>
+          <p class="fs-5">
+            Shipping charges are calculated at checkout based on order weight, delivery location, and courier service. Free shipping may be available during promotional periods or for qualifying orders.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">3. Order Tracking</h2>
+          <p class="fs-5">
+            Once your order is shipped, you will receive a confirmation email with a tracking number. You can use this number to track the progress of your delivery in real time.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">4. Delays & Lost Packages</h2>
+          <p class="fs-5">
+            While we strive for timely delivery, shipping delays may occur due to carrier issues, customs, or weather conditions. If your package appears lost, please contact us at 
+            <a href="mailto:support@electro.myshopify.com" class="custom-link">support@electro.myshopify.com</a>.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">5. Return Eligibility</h2>
+          <p class="fs-5">
+            You can return items within 14 days of delivery. Products must be unused, in original packaging, and in resellable condition. Items like earphones, opened electronics, and digital goods are non-returnable for hygiene and licensing reasons.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">6. Return Process</h2>
+          <p class="fs-5">
+            To initiate a return, email us at 
+            <a href="mailto:support@electro.myshopify.com" class="custom-link">support@electro.myshopify.com</a> with your order number and reason for return. Once approved, you'll receive instructions on how to send your item back.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">7. Refunds</h2>
+          <p class="fs-5">
+            Once your return is received and inspected, we will notify you of approval or rejection. Approved refunds will be processed to your original payment method within 5–10 business days.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold  ">8. Exchanges</h2>
+          <p class="fs-5">
+            If you received a defective or wrong item, we will gladly exchange it. Please contact us within 3 days of delivery to initiate the process.
+          </p>
+        </div>
+
+        <div class="policy-section mb-4">
+          <h2 class="fw-bold">9. Contact Us</h2>
+          <p class="fs-5">
+            Have questions about shipping or returns? Reach out to us anytime via our 
+            <a href="/contact" class="custom-link">Contact Us</a> page or email us at 
+            <a href="mailto:support@electro.myshopify.com" class="custom-link">support@electro.myshopify.com</a>.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS (optional for components) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login & Register - Arena Electro</title>
+
+  <!-- Google Fonts & Bootstrap 5 -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: #0a0a0a;
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    .gold-glow-bg {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120vw;
+      height: 120vh;
+      background: radial-gradient(circle at center, #fcd253, #ffb700, transparent 80%);
+      opacity: 0.08;
+      filter: blur(150px);
+      z-index: 0;
+      pointer-events: none;
+      animation: pulse 15s infinite alternate ease-in-out;
+    }
+
+    @keyframes pulse {
+      0% { transform: translateX(-50%) scale(1); }
+      100% { transform: translateX(-50%) scale(1.1); }
+    }
+
+    .auth-wrapper {
+      max-width: 480px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    h3 {
+      font-weight: 700;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #fcd253;
+      padding-bottom: .5rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-control {
+      background: #1b1b1b;
+      border: 1px solid #333;
+      color: #fff;
+      border-radius: 30px;
+      padding: 0.75rem 1rem;
+    }
+
+    .form-control:focus {
+      border-color: #ffc107;
+      background-color: #1b1b1b;
+      box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+    }
+
+    .btn-yellow {
+      background: #ffc107;
+      border: none;
+      color: #000;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 0.6rem 1.2rem;
+    }
+
+    .btn-yellow:hover {
+      background: #e0a800;
+      color: #fff;
+    }
+
+    .link-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 1.2rem;
+      color: #aaa;
+    }
+
+    .link-row a {
+      color: #fcd253;
+      text-decoration: none;
+    }
+
+    ul.features-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul.features-list li::before {
+      content: "✔ ";
+      color: #fcd253;
+      margin-right: 5px;
+    }
+
+    .collapse-form {
+      animation: fadeIn 0.4s ease-in-out;
+      background: #111;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: 1rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="gold-glow-bg"></div>
+
+  <div class="auth-wrapper  mb-5">
+    <!-- Login Section -->
+    <h3>Login</h3>
+    <p>Welcome back! Sign in to your account</p>
+    <form method="post" action="/account/login">
+      <input type="hidden" name="form_type" value="customer_login">
+      <div class="mb-3">
+        <label>Email Address*</label>
+        <input type="email" name="customer[email]" class="form-control" required>
+      </div>
+      <div class="mb-2">
+        <label>Password*</label>
+        <input type="password" name="customer[password]" class="form-control" required>
+      </div>
+      <div class="link-row">
+        <a href="/">Return to Store</a>
+        <a href="/account/recover">Forgotten Password?</a>
+      </div>
+      <button type="submit" class="btn btn-yellow w-100 mb-3">Login</button>
+    </form>
+
+    <!-- Create Account Info + Toggle Button -->
+    <h3 class="mt-4">Create New Account</h3>
+    <p>Create your own account</p>
+    <p>Sign up today and you'll be able to:</p>
+    <ul class="features-list mb-3">
+      <li>Speed your way through the checkout</li>
+      <li>Track your orders easily</li>
+      <li>Keep a record of all your purchases</li>
+    </ul>
+
+    <button class="btn btn-yellow w-100" type="button" data-bs-toggle="collapse" data-bs-target="#registerCollapse" aria-expanded="false">
+      Register
+    </button>
+
+    <!-- Collapsible Registration Form -->
+    <div class="collapse" id="registerCollapse">
+      <div class="collapse-form">
+        <form method="post" action="/account">
+          <input type="hidden" name="form_type" value="create_customer">
+          <div class="mb-3">
+            <label>Full Name</label>
+            <input type="text" name="customer[first_name]" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label>Email</label>
+            <input type="email" name="customer[email]" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label>Password</label>
+            <input type="password" name="customer[password]" class="form-control" required>
+          </div>
+          <button type="submit" class="btn btn-yellow w-100">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  const registerBtn = document.querySelector('[data-bs-target="#registerCollapse"]');
+  registerBtn.addEventListener('click', () => {
+    setTimeout(() => {
+      document.querySelector('#registerCollapse').scrollIntoView({ behavior: 'smooth' });
+    }, 350); // Delay to wait for collapse animation
+  });
+</script>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

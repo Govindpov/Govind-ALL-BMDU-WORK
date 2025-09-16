@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sleepy Owl UI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet"  href="./style.css" >
+ 
+</head>
+<body  class="popup-page">
+
+<div class="container py-5   mb-5"  >
+
+  <!-- Banner -->
+  <div class="mb-3">
+    <img src="./content-image/5060188.jpg" class="img-fluid rounded" alt="Promo Banner">
+  </div>
+
+  <!-- 4 Side-by-Side Icon Buttons -->
+  <div class="row g-2 mb-3">
+    <div class="col-6">
+      <div class="box-btn">
+        <div class="icon-circle"><i class="bi bi-wallet2"></i></div>
+        Recharge
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="box-btn">
+        <div class="icon-circle"><i class="bi bi-cash-coin"></i></div>
+        Withdraw
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="box-btn">
+        <div class="icon-circle"><i class="bi bi-headset"></i></div>
+        Service
+      </div>
+    </div>
+    <div class="col-6">
+      <div class="box-btn">
+        <div class="icon-circle"><i class="bi bi-send"></i></div>
+        Channel
+      </div>
+    </div>
+  </div>
+
+  <!-- Box 1: Tab Buttons -->
+  <div class="tab-box d-flex justify-content-between">
+    <button class="btn active w-50 me-2">Day Income</button>
+    <button class="btn w-50">VIP Plan</button>
+  </div>
+
+  <!-- Box 2: Day Income Inner Gray Box with 2 Column Info -->
+  <div class="day-income-box">
+    <div class="row mb-3">
+      <div class="col-3">
+        <p class="mb-1   ">Price  </p>
+        <p>₹ 470</p>
+        <p class="mb-1  ">Day </p>
+         <p  class=""> 150</p>
+      </div>
+      <div class="col-3">
+        <p class="mb-1  ">Daily profit </p>
+         <p class="">₹ 120</p>
+         
+        <p class="mb-1  ">Total profit </p>
+         <p  class="">₹ 18000</p>
+      </div>
+    
+    <div class="col-6    text-center">
+      <img src="./content-image/7922123.jpg" class="img-fluid rounded " style="height: 100px;"  alt="Plan A">
+      <p class="fw-bold mt-2 mb-0">Plan - A 🔥</p>
+    </div>
+  </div>
+  </div>
+
+  <!-- Buy Button -->
+  <div class="text-center">
+    <button class="btn buy-btn"  id="buyNowBtn">Buy Now</button>
+  </div>
+
+</div>
+
+<!-- Bottom Navigation -->
+<div class="bottom-nav fixed-bottom d-flex justify-content-around py-2  px-5">
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-house-door-fill"></i><br>Home
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-people-fill"></i><br>Team
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-share-fill"></i><br>Share
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-person-circle"></i><br>My
+  </a>
+</div>
+
+<!-- Auto Popup Modal -->
+<div class="modal fade" id="sleepyModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 p-3 text-center  mx-3">
+
+      <!-- Close Button -->
+      <div class="text-end">
+        <button type="button" class="btn-close btn-sm" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <h4 class="fw-bold mb-2  mt-3">🔥 Long-term APP 🔥</h4>
+      <p class="mb-3  mt-3  fs-5">Welcome to join <strong>Sleepy Owl</strong></p>
+
+      <p class="text-success mb-1   text-start">✅ Minimum deposit ₹470</p>
+      <p class="text-success mb-2   text-start">✅ Minimum withdrawal ₹120</p>
+
+      <p class="fw-bold text-danger mb-2">🔥 Invitation commission 🔥</p>
+     
+<!-- Perfectly aligned: LV - 1 (left) | 25% (right) -->
+<div class=" mb-3 text-start  " style= "width: 95%;     ">
+  <div class="d-flex justify-content-between  p-1"  style="background-color: #f4e373">
+    <span class="text-start">LV - 1</span>
+    <span class="text-end fw-bold">25%</span>
+  </div>
+  <div class="d-flex justify-content-between border-bottom p-1" >
+    <span class="text-start">LV - 2</span>
+    <span class="text-end fw-bold">3%</span>
+  </div>
+  <div class="d-flex justify-content-between p-1" style="background-color: #f4e373">
+    <span class="text-start">LV - 3</span>
+    <span class="text-end fw-bold">2%</span>
+  </div>
+</div>
+
+      <p class="small text-muted mt-3 mb-2">Start your money-making journey and create a wealth future with you! 👇👇👇</p>
+
+      <button class="btn btn-white w-100 mt-2"  style="background-color: #271a13;   color: #fff;">
+        <i class="bi bi-send-fill me-2"></i> Join Channel
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Bootstrap JS -->
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Attach click event to show modal
+  document.addEventListener("DOMContentLoaded", function () {
+    document.getElementById("buyNowBtn").addEventListener("click", function () {
+      var sleepyModal = new bootstrap.Modal(document.getElementById('sleepyModal'));
+      sleepyModal.show();
+    });
+  });
+</script>
+
+</body>
+</html>
+
+
+

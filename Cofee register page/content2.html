@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Registration</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+     <link rel="stylesheet"  href="./style.css">
+</head>
+<body>
+    <div class="container">
+
+  <div class="register-wrapper text-center  mb-5">
+    <!-- Top image section -->
+    <img src="./content-image/flat-lay-coffee-beans-jug-with-glass-jar-cup-coffee-chocolate-chip-cookies-yellow-background-horizontal.jpg" class="img-fluid mb-3" alt="Top Banner"> <!-- Replace with real image -->
+
+    <!-- Logo -->
+    <div class="logo-circle mb-3">
+      <img src="./content-image/c0a6168c-9205-489d-a747-11e13e2742d1.jpg" alt="Owl Icon"> <!-- Replace with real owl logo -->
+    </div>
+
+    <!-- User Registration Form -->
+    <h6 class="text-white fw-semibold mb-3    text-start   fs-4">User Registration</h6>
+
+   <!-- Phone Number Input with vertical divider after +91 -->
+<div class="input-group" style="background: white; border-radius: 25px; overflow: hidden;">
+  <span class="input-group-text bg-white border-0" style="padding-right: 0.5rem;">
+    +91
+    <span style="display:inline-block; height:20px; width:1px; background:#040404; margin-left:8px;"></span>
+  </span>
+  <input type="tel" class="form-control border-0" placeholder="Enter Phone Number">
+</div>
+    <!-- New Password -->
+    <div class="input-group">
+      
+      <input type="password" class="form-control" placeholder="Please new password" id="newPassword">
+      <span class="input-group-text eye-toggle" onclick="toggleVisibility('newPassword', this)">
+        <i class="bi bi-eye-slash"></i>
+      </span>
+    </div>
+
+    <!-- Confirm Password -->
+    <div class="input-group">
+      
+      <input type="password" class="form-control" placeholder="Please new password again" id="confirmPassword">
+      <span class="input-group-text eye-toggle" onclick="toggleVisibility('confirmPassword', this)">
+        <i class="bi bi-eye-slash"></i>
+      </span>
+    </div>
+
+    <!-- Withdrawal Password -->
+    <div class="input-group">
+      
+      <input type="password" class="form-control" placeholder="Enter Withdrawal Password" id="withdrawPassword">
+      <span class="input-group-text eye-toggle" onclick="toggleVisibility('withdrawPassword', this)">
+        <i class="bi bi-eye-slash"></i>
+      </span>
+    </div>
+    <!-- Referral Code -->
+    <div class="input-group">
+      <span class="input-group-text">
+        <i class="bi bi-person-plus-fill"></i>
+      </span>
+      <input type="text" class="form-control  custom-placeholder"   placeholder="f2464a4b"    id="f2464a4b">
+    </div>
+
+    <!-- Register Button -->
+    <button class="btn btn-register"  onclick="location.href=''"         >REGISTER</button>
+
+    <!-- Small text -->
+    <div class="small-text   mb=5">
+      Already have an account?
+       <a href="../cofee login page/content.html" class="text-decoration-none fw-semibold text-dark">Login</a>
+    </div>
+  </div>
+  </div>
+
+  <!-- Bootstrap Icons (for eye and user icons) -->
+   <script>
+  function toggleVisibility(inputId, toggleBtn) {
+    const input = document.getElementById(inputId);
+    const icon = toggleBtn.querySelector('i');
+
+    if (input.type === "password") {
+      input.type = "text";
+      icon.classList.remove("bi-eye-slash");
+      icon.classList.add("bi-eye");
+    } else {
+      input.type = "password";
+      icon.classList.remove("bi-eye");
+      icon.classList.add("bi-eye-slash");
+    }
+  }
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Recharge</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .header {
+      background-color: #5b2c10;
+      color: white;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+    }
+    .header i {
+      font-size: 1.2rem;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+    .pill-buttons .btn {
+      border-radius: 20px;
+      margin: 4px 4px;
+      font-size: 0.85rem;
+    }
+    .pay-method {
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .pay-selected {
+      background: linear-gradient(to right, #e0f8d8, #f6e9d6);
+      border-left: 5px solid green;
+    }
+    .pay-button {
+      background-color: #5b2c10;
+      color: white;
+      font-weight: 600;
+      border-radius: 10px;
+      padding: 12px;
+      margin-top: 10px;
+    }
+    .note-box {
+      background-color: #fff6e5;
+      padding: 8px 12px;
+      border-left: 3px solid #5b2c10;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <i class="bi bi-arrow-left" onclick="history.back()"></i>
+  <strong>Recharge</strong>
+</div>
+
+<div class="container py-4">
+  <h6 class="fw-bold">Balance Recharge</h6>
+  <p class="text-muted" style="font-size: 0.85rem;">Please enter the recharge amount</p>
+
+  <!-- Pills -->
+  <div class="pill-buttons mb-3">
+    <button class="btn btn-outline-secondary" onclick="setAmount(470)">470</button>
+    <button class="btn btn-outline-secondary" onclick="setAmount(1900)">1900</button>
+    <button class="btn btn-outline-secondary" onclick="setAmount(4900)">4900</button>
+    <button class="btn btn-outline-secondary" onclick="setAmount(16900)">16900</button>
+    <button class="btn btn-outline-secondary" onclick="setAmount(26900)">26900</button>
+    <button class="btn btn-outline-secondary" onclick="setAmount(48900)">48900</button>
+  </div>
+
+  <!-- Input -->
+  <div class="mb-3">
+    <label class="form-label">₹</label>
+    <input type="number" class="form-control" id="amountInput" value="500" min="470" />
+  </div>
+
+  <!-- Pay Method -->
+  <p class="text-muted" style="font-size: 0.85rem;">Please select the recharge channel</p>
+  <div class="pay-method pay-selected" onclick="selectMethod(this)">✔️ Pay - A</div>
+  <div class="pay-method bg-light" onclick="selectMethod(this)">Pay - B</div>
+
+  <!-- Pay Button -->
+  <a id="payLink" class="btn pay-button w-100" href="#" target="_blank">Pay ₹500</a>
+
+  <!-- Notes -->
+  <div class="note-box mt-3">Minimum top-up: 470RS</div>
+  <div class="note-box">Please pay and submit UTR within the stipulated time.</div>
+  <div class="note-box">Do not save old account top-ups.</div>
+</div>
+
+<script>
+  function setAmount(amount) {
+    document.getElementById('amountInput').value = amount;
+    updatePayLink();
+  }
+
+  function updatePayLink() {
+    const amount = document.getElementById('amountInput').value;
+    const payeeVPA = "yourupiid@bank"; // Replace with actual UPI ID
+    const name = "Recharge Account";
+
+    const upiLink = `upi://pay?pa=${payeeVPA}&pn=${encodeURIComponent(name)}&am=${amount}&cu=INR`;
+    document.getElementById('payLink').href = upiLink;
+    document.getElementById('payLink').textContent = `Pay ₹${amount}`;
+  }
+
+  function selectMethod(selected) {
+    document.querySelectorAll('.pay-method').forEach(el => el.classList.remove('pay-selected'));
+    selected.classList.add('pay-selected');
+  }
+
+  // Update link on input change
+  document.getElementById('amountInput').addEventListener('input', updatePayLink);
+  updatePayLink();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

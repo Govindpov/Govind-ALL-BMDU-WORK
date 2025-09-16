@@ -1,0 +1,331 @@
+ 
+ /*Section 1*/
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff;
+    }
+
+    .contact-section {
+      position: relative;
+      padding: 80px 0;
+      overflow: hidden;
+    }
+    input ::placeholder{
+      color: #000 !important;
+    }
+   
+    .blue-bar-img {
+      position: absolute;
+      top: 0;
+      right: 0;
+      z-index: 0;
+      width: 300px;
+      height: auto;
+      object-fit: contain;
+      pointer-events: none;
+    }
+
+    
+
+    @media (max-width: 767.98px) {
+      .blue-bar-img {
+        display: none;
+      }
+    }
+   
+    .contact-form {
+      position: relative;
+      z-index: 3;
+    }
+
+    .form-control {
+      border: none;
+      border-bottom: 1px solid #aaa;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    .form-control:focus {
+      border-color: #00558c;
+      box-shadow: none;
+    }
+
+    .submit-btn {
+      background-color: #005b8f;
+      color: white;
+      border-radius: 30px;
+      padding: 10px 40px;
+      border: none;
+    }
+
+    .submit-btn:hover {
+      background-color: #004f7a;
+    }
+  
+
+    .black-card-wrapper {
+      background-color: #000;
+      color: #fff;
+      width: 660px;
+      padding: 60px 40px;
+      border-radius: 20px 0 0 20px;
+      position: absolute;
+      top: 20%;
+      right: -17%;
+      transform: translateY(-50%);
+      z-index: 1;
+    }
+
+    .black-card-wrapper h4 {
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    .black-card-wrapper p {
+      margin-bottom: 15px;
+      font-size: 25px;
+      display: flex;
+      align-items: center;
+      max-width: 500px;
+    }
+
+    .black-card-wrapper i {
+      font-size: 18px;
+      margin-right: 10px;
+      color: #fff;
+    }
+    input.form-control{
+        border: none;
+        border-bottom: 1px solid black;
+        max-width: 400px;
+    }
+    .form-control{
+        border: 1px solid black;
+    }
+      @media (max-width: 1199.20px) {
+      .black-card-wrapper {
+        position: absolute;
+        right: -45%;
+      }
+    }
+     @media (max-width: 1086px) {
+      .black-card-wrapper {
+        position: absolute;
+        left: 8%;
+      }}
+     @media (max-width: 1086px) {
+      .black-card-wrapper p{
+        font-size: 22px;
+        max-width: 350px;
+      }}
+
+    @media (max-width: 991.30px) {
+      .black-card-wrapper {
+        position: absolute;
+        left: 10%;
+        
+      }
+      .black-card-wrapper p{
+        font-size: 18px;
+        max-width: 300px;
+      }
+     
+    }
+
+
+    /* ✅ Stack below form on mobile */
+    @media (max-width: 767.98px) {
+      .black-card-wrapper {
+        position: static;
+        transform: none;
+        margin: 30px auto 0 auto;
+        padding: 40px 25px;
+        width: 100%;
+        max-width: 500px;
+        border-radius: 20px;
+      }
+    }
+     
+     /*Section 2*/
+
+     .info-card {
+      background: linear-gradient(to bottom, #e5f2fb, #bcddee);
+      border-radius: 20px;
+      padding: 40px 20px;
+      margin: 50px auto;
+      max-width: 100%;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .info-card.animate {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .location-text {
+        font-size: 1.2rem !important;
+        max-width: 400px !important;
+    }
+
+    .info-card h4 {
+      font-weight: 700;
+      margin-bottom: 20px;
+      font-size: 1.8rem;
+    }
+
+    .info-card p {
+      font-size: 1.9rem;
+      color: #333;
+      margin-bottom: 10px;
+      max-width: 600px;
+    }
+
+    .info-card a {
+      color: #007bff;
+      text-decoration: none;
+    }
+
+    .info-card a:hover {
+      text-decoration: underline;
+    }
+
+    .flag-icon {
+      width: 24px;
+      height: auto;
+      margin-right: 8px;
+    }
+
+    .map-responsive {
+      overflow: hidden;
+      padding-bottom: 56.25%;
+      position: relative;
+      border-radius: 10px;
+    }
+
+    .map-responsive iframe {
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 100%;
+      position: absolute;
+      border: 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+      
+    
+    @media (max-width: 768px) {
+      .info-card {
+        padding: 30px 15px;
+      }
+
+      .info-card h4 {
+        font-size: 1.5rem;
+      }
+
+      .info-card p {
+        font-size: 1.2rem;
+      }
+
+      .map-responsive {
+        margin-top: 20px;
+      }
+    }
+     @media (max-width: 1200px) {
+      .map-responsive {
+        margin-top: 40px;
+      }
+    }
+     @media (max-width: 1191px) {
+      .map-responsive {
+        margin-top: 40px;
+      }
+    }
+     /*Section 3*/
+
+     .sales-section {
+      padding: 60px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .sales-section.animate {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .sales-section h2 {
+      font-weight: 700;
+      font-size: 1.9rem;
+      max-width: 500px;
+    }
+
+    .sales-section p {
+      font-size: 1rem;
+      color: #444;
+      margin-top: 20px;
+    }
+
+    @media (min-width: 768px) {
+      .sales-section h2 {
+        font-size: 2.2rem;
+      }
+
+      .sales-section p {
+        font-size: 1.1rem;
+      }
+    }
+     /* Section 4*/
+     
+    .contact-box {
+      background-color: #cceaff;
+      border-radius: 20px;
+      padding: 50px 30px;
+      text-align: center;
+      max-width: 100%;
+      margin: 50px auto;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .contact-box.animate {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .contact-box h2 {
+      font-weight: 700;
+      font-size: 4rem;
+      color: #000;
+    }
+
+    .contact-box p {
+      font-size: 1.777rem;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .contact-box .btn-contact {
+      background-color: #005fa3;
+      color: #fff;
+      border-radius: 30px;
+      padding: 10px 30px;
+      font-weight: 500;
+      transition: background 0.3s ease;
+    }
+
+    .contact-box .btn-contact:hover {
+      background-color: #004b82;
+    }
+    @media (max-width: 768px) {
+      .contact-box h2 {
+        font-size: 2rem;
+      }
+    }

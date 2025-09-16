@@ -1,0 +1,70 @@
+ * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      font-family: 'Outfit', sans-serif;
+      background: #0a0a0a;
+      color: #eee;
+      overflow-x: hidden;
+      position: relative;
+    }
+      
+
+    .gold-glow-bg {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120vw;
+      height: 120vh;
+      background: radial-gradient(circle at center, #fcd253, #ffb700, transparent 80%);
+      opacity: 0.08;
+      filter: blur(150px);
+      z-index: 0;
+      pointer-events: none;
+      animation: slowPulse 15s infinite alternate ease-in-out;
+    }
+
+    @keyframes slowPulse {
+      0% { transform: translateX(-50%) scale(1); }
+      100% { transform: translateX(-50%) scale(1.1); }
+    }
+
+    .policy-header h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #ffe38d, #ffc107);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+    }
+
+    .policy-section h2 {
+      font-size: 1.5rem;
+      color: #fcd253;
+      margin-bottom: 0.8rem;
+    }
+
+    .policy-section p {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    a.custom-link {
+      color: #fcd253;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .policy-header h1 {
+        font-size: 2.2rem;
+      }
+
+      .policy-section h2 {
+        font-size: 1.2rem;
+      }
+    }

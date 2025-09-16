@@ -1,0 +1,42 @@
+ .hero-section {
+      background: linear-gradient(rgba(0,0,0,0.5)),
+        url('./content-image/shopping-cart-bags-boxes-isolated_1205-6418.avif') center center / cover no-repeat;
+      color: white;
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      padding: 0 15px;
+      z-index: 1;
+      
+      
+    }
+
+    .search-bar-wrapper {
+      background-color: #fff;
+      padding: 1rem;
+    }
+
+    .search-bar {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .search-bar select,
+    .search-bar input,
+    .search-bar button {
+      height: 48px;
+    }
+
+    @media (max-width: 768px) {
+      .search-bar {
+        flex-direction: column;
+      }
+
+      .search-bar select,
+      .search-bar input,
+      .search-bar button {
+        width: 100%;
+      }
+    }

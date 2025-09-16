@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login & Register - Arena Electro</title>
+
+  <!-- Google Fonts & Bootstrap 5 -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<link rel="stylesheet"  href="./style.css"/>
+   
+</head>
+<body>
+<!-- OUR SERVICES SECTION -->
+<section class="py-5  text-center">
+  <div class="container">
+    <h2 class="display-5 fw-bold mb-2">Our Services</h2>
+    <p class="text-white mb-5 fs-5">Delivering premium electronic solutions with trust, speed, and support.</p>
+
+    <div class="row g-5 justify-content-center">
+      <!-- VISIBLE CARDS -->
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-truck-fast fa-2x text-primary"></i>
+          <h5 class="fw-bold   text-white">Express Delivery</h5>
+          <p class="text-white small">Lightning-fast delivery for your electronics within 48 hours.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-screwdriver-wrench fa-2x text-success"></i>
+          <h5 class="fw-bold   text-white">Free Installation</h5>
+          <p class="text-white small">We offer free expert installation for TVs, ACs, and more.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-rotate-left fa-2x text-dark"></i>
+          <h5 class="fw-bold   text-white">Easy Returns</h5>
+          <p class="text-white small">7-day return or replacement guaranteed on all products.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-credit-card fa-2x text-danger"></i>
+          <h5 class="fw-bold   text-white">Flexible EMI</h5>
+          <p class="text-white small">Buy now and pay later with no-cost EMI on top banks.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-headset fa-2x text-info"></i>
+          <h5 class="fw-bold   text-white">24/7 Tech Support</h5>
+          <p class="text-white small">Need help? Our experts are available any time, any day.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="service-card equal-height">
+          <i class="fas fa-shield-halved fa-2x text-dark"></i>
+          <h5 class="fw-bold   text-white">Extended Warranty</h5>
+          <p class="text-white small">Protect your purchase with affordable extended warranties.</p>
+        </div>
+      </div>
+
+      <!-- HIDDEN CARDS -->
+      <div class="col-md-4 more-services d-none">
+        <div class="service-card equal-height">
+          <i class="fas fa-box-open fa-2x text-secondary"></i>
+          <h5 class="fw-bold  text-white">Bulk Orders</h5>
+          <p class="text-white small">Special rates and service for corporate or bulk buyers.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 more-services d-none">
+        <div class="service-card equal-height">
+          <i class="fas fa-bolt fa-2x text-black"></i>
+          <h5 class="fw-bold   text-white">Power Backup</h5>
+          <p class="text-white small">UPS and inverters to keep your gadgets running smoothly.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4 more-services d-none">
+        <div class="service-card equal-height">
+          <i class="fas fa-star fa-2x text-primary"></i>
+          <h5 class="fw-bold   text-white">Top Brands</h5>
+          <p class="text-white small">Only trusted electronics brands with full manufacturer warranty.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEE MORE BUTTON -->
+    <div class="mt-4">
+      <button id="seeMoreBtn" class="btn btn-outline-warning px-4 py-2">
+        See More
+      </button>
+    </div>
+
+    <p class="mt-5 text-white small">
+      Visit us at <a href="https://arena-electro.myshopify.com" class="fw-semibold text-decoration-none text-warning">arena-electro.myshopify.com</a>
+    </p>
+  </div>
+</section>
+
+<!-- TOGGLE SCRIPT -->
+<script>
+  document.getElementById('seeMoreBtn').addEventListener('click', function () {
+    const cards = document.querySelectorAll('.more-services');
+    cards.forEach(card => card.classList.toggle('d-none'));
+    this.textContent = this.textContent === 'See Less' ? 'See More' : 'See Less';
+  });
+</script>
+
+

@@ -1,0 +1,109 @@
+ body {
+      font-family: 'Outfit', sans-serif;
+      background: #0a0a0a;
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    .gold-glow-bg {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120vw;
+      height: 120vh;
+      background: radial-gradient(circle at center, #fcd253, #ffb700, transparent 80%);
+      opacity: 0.08;
+      filter: blur(150px);
+      z-index: 0;
+      pointer-events: none;
+      animation: pulse 15s infinite alternate ease-in-out;
+    }
+
+    @keyframes pulse {
+      0% { transform: translateX(-50%) scale(1); }
+      100% { transform: translateX(-50%) scale(1.1); }
+    }
+
+    .auth-wrapper {
+      max-width: 480px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    h3 {
+      font-weight: 700;
+      font-size: 1.5rem;
+      border-bottom: 2px solid #fcd253;
+      padding-bottom: .5rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-control {
+      background: #1b1b1b;
+      border: 1px solid #333;
+      color: #fff;
+      border-radius: 30px;
+      padding: 0.75rem 1rem;
+    }
+
+    .form-control:focus {
+      border-color: #ffc107;
+      background-color: #1b1b1b;
+      box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.25);
+    }
+
+    .btn-yellow {
+      background: #ffc107;
+      border: none;
+      color: #000;
+      font-weight: 600;
+      border-radius: 30px;
+      padding: 0.6rem 1.2rem;
+    }
+
+    .btn-yellow:hover {
+      background: #e0a800;
+      color: #fff;
+    }
+
+    .link-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 1.2rem;
+      color: #aaa;
+    }
+
+    .link-row a {
+      color: #fcd253;
+      text-decoration: none;
+    }
+
+    ul.features-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul.features-list li::before {
+      content: "✔ ";
+      color: #fcd253;
+      margin-right: 5px;
+    }
+
+    .collapse-form {
+      animation: fadeIn 0.4s ease-in-out;
+      background: #111;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      margin-top: 1rem;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }

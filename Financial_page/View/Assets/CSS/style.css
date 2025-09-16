@@ -1,0 +1,371 @@
+   .btn-custom {
+      background-color: #a8e7bd !important;
+      color: #125a38;
+      border-radius: 12px;
+      font-weight: 500;
+      font-size: 16px;
+      border: none;
+    }
+
+    .avatars img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #fff;
+      margin-left: -10px;
+    }
+
+    .avatar-count {
+      background-color: #4caf50;
+      color: white;
+      font-size: 18px;
+      font-weight: 500;
+      padding: 5px 5px ;
+      border-radius: 50px;
+      margin-left: -10px;
+    }
+
+    @media (max-width: 768px) {
+      .text-col {
+        text-align: center;
+      }
+      .btn-custom {
+        display: block;
+        margin: 0 auto;
+      }
+    }
+    @media (max-width: 768px) {
+      .rating-img {
+        max-width: 60%;
+      }
+      
+    }
+       .feature-card {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+      padding: 20px;
+    }
+    .graph {
+      
+      border-radius: 10px;
+      height: 200px;
+      width: 100%;
+    }
+    .highlight-feature {
+      background-color: #d8f3bc;
+      border-radius: 10px;
+      padding: 10px;
+    }
+    .feature-icon {
+      
+      margin-right: 10px;
+      margin-top: 4px;
+    }
+     .service-card {
+      border: 1px solid #fafafa;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(75, 155, 106, 0.1);
+      background-color: #fff;
+    }
+
+    .icon {
+      background-color: #89b898;
+      width: 30px;
+      height:30 px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 10px;
+    }
+
+    .learn-more {
+      color: green;
+      font-weight: 600;
+      margin-top: 10px;
+      display: inline-block;
+    }
+
+    .position-relative-container {
+      position: relative;
+    }
+
+    .phone-image {
+      position: absolute;
+      top: 30%;
+      left: 48%;
+      transform: translate(-50%, -30%);
+      z-index: 1;
+      max-height: 520px;
+      width: auto;
+    }
+
+    .z-2 {
+      z-index: 2;
+    }
+
+    @media (max-width: 850px) {
+      .phone-image {
+        position: static;
+        transform: none;
+        max-width: 100%;
+        margin: 20px auto;
+        display: block;
+        
+      }
+    }
+    @media (max-width: 850px) {
+      .phone-image {
+        position: static;
+        transform: none;
+        max-width: 100%;
+        margin: 20px auto;
+        display: block;
+        
+      }
+    }
+  
+    @media (max-width: 850px) {
+      .trust-img{
+        position: static;
+        transform: none;
+        max-width: 45%
+        
+      }
+    }
+      .rating-img {
+      
+      position: absolute;
+      
+      top: 55%;
+      right: 50%;
+      z-index: 1;
+    }
+    .trust-img {
+      
+      position: absolute;
+      top: 86%;
+      right:15%;
+      z-index: 2;
+    }
+    .image-wrapper {
+      position: relative;
+      display: inline-block;
+    }
+    .main-img {
+      width: 100%;
+      height: auto;
+    }
+      .step-card {
+      border: 1px solid #eee;
+      border-radius: 20px;
+      text-align: center;
+      padding: 30px 20px;
+      height: 100%;
+      transition: box-shadow 0.3s;
+    }
+
+    .step-card:hover {
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    .step-number {
+      font-size: 32px;
+      font-weight: 700;
+      color: #28a745;
+      margin-bottom: 20px;
+    }
+
+    .step-img {
+      width: 100px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+
+    .step-title {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .step-desc {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .section-heading {
+      font-size: 40px;
+      font-weight: 700;
+    }
+
+    .badge-outline {
+      border: 1px solid #28a745;
+      color: #28a745;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+
+    .case-study-section {
+    
+      
+      
+       background-image: linear-gradient(rgba(0,0,0,0.5)),url("/View/Assets/Image/Rectangle\ 24245.jpg");
+                
+                
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: cover;
+                position: relative;
+                height: 500px;
+            
+                margin-top: 150px;
+               
+                display: flex;
+                
+                
+} 
+
+    .testimonial {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #f9f9f9;
+        }
+        .star-rating {
+            color: gold;
+        }
+         .case-image-box {
+      background: url('/View/Assets/Image/Rectangle\ 24245.jpg') no-repeat center center;
+      background-size: cover;
+      height: 100%;
+      min-height: 300px;
+      position: relative;
+      border-radius: 0.5rem;
+      overflow: hidden;
+    }
+
+    .overlay-content {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      color: white;
+      padding: 1rem;
+    }
+
+
+       .badge-custom {
+        background-color: #7fdb83;
+        color: white;
+        font-size: 0.75rem;
+        padding: 0.3rem 0.75rem;
+        border-radius: 50px;
+         float: inline-end;
+      margin-left: 5px;
+      }
+       .badge-customer-trust {
+        background-color: #17b31f;
+        color: white;
+        font-size: 1.3rem;
+        padding: 10px;
+        border-radius: 50px;
+      }
+      .testimonial-card {
+        border-radius: 1rem;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+        background-color: #f9f9f9;
+        padding: 20px 20px;
+        margin-bottom: 1.5rem;
+        position: relative;
+        margin-left: 20px;
+        
+        
+      }
+      .testimonial-rating {
+        color: #28a745;
+        font-weight: bold;
+      }
+      .testimonial-img {
+        width: 40px;
+        height: 40px;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+
+
+       /* FAQ CSS  */
+ /* ------------- FAQ Style  */
+
+  .accordion-button::after {
+    display: none;
+  }
+
+  .faq-toggle::before {
+    content: '+';
+    font-size: 1.5rem;
+    float: right;
+  }
+
+  .accordion-button[aria-expanded="true"] .faq-toggle::before {
+    content: '–'; /* Minus when expanded */
+  }
+
+  .accordion-button {
+    font-weight: 500;
+    font-size: 1.1rem;
+    /* background-color: transparent; */
+    border: none;
+    box-shadow: none;
+    padding-left: 0;
+    padding-right: 0;
+    color: #000 !important;
+    background-color: white !important;
+  }
+  
+  
+
+  .accordion-body {
+    padding-left: 0;
+    padding-right: 0;
+    color: #6c757d;
+    font-size: 0.95rem;
+  }
+
+  .accordion-item {
+    border: none;
+    /* border-bottom: 1px solid #dee2e6; */
+    margin-bottom: 0.5rem;
+  }
+
+  h2.faq-title {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+  }
+
+  .accordion-button{
+    outline: none;
+    border: none;
+    box-shadow: none !important;
+  }
+ li{
+  padding-top: 1rem;
+ }
+
+
+
+
+
+
+
+
+
+

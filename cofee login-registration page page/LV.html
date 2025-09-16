@@ -1,0 +1,172 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Team Levels</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+   <link rel="stylesheet"  href="./style.css"/>
+ 
+</head>
+<body  class="level">
+  <div class="container py-5">
+    <!-- Tab Buttons -->
+    <div class="tab-btns d-flex mb-3">
+  <button class="btn flex-fill active" onclick="loadLevel('lv1', this)">LV.1</button>
+  <button class="btn flex-fill" onclick="loadLevel('lv2', this)">LV.2</button>
+  <button class="btn flex-fill" onclick="loadLevel('lv3', this)">LV.3</button>
+</div>
+
+
+    <!-- Cards -->
+    <div id="info-cards" class="row text-center g-3 mb-3"></div>
+
+    <!-- View Button + Section -->
+    <div class="mb-3">
+      <button id="view-btn" class="btn btn-outline-dark-custom w-100">View LV.1</button>
+      <div id="viewSection" class="expandable bg-light rounded p-3 mt-2"></div>
+    </div>
+
+    <!-- Recharge Button + Section -->
+    <div class="mb-3">
+      <button id="recharge-btn" class="btn btn-outline-dark-custom w-100">Subordinate Recharge LV.1</button>
+      <div id="rechargeSection" class="expandable bg-light rounded p-3 mt-2"></div>
+    </div>
+  </div>
+
+ 
+<!-- Bottom Navigation -->
+<div class="bottom-nav fixed-bottom d-flex justify-content-around py-2 px-4 bg-white border-top">
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-house-door-fill"></i><br>Home
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-share-fill"></i><br>Share
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-people-fill"></i><br>Team
+  </a>
+  <a href="#" class="nav-link text-center">
+    <i class="bi bi-person-circle"></i><br>My
+  </a>
+</div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const levelData = {
+      lv1: {
+        "Team Size": 5,
+        "Team Recharge": 1200,
+        "Number of Investors": 3,
+        "Purchase Commission": 210
+      },
+      lv2: {
+        "Team Size": 8,
+        "Team Recharge": 2500,
+        "Number of Investors": 5,
+        "Purchase Commission": 370
+      },
+      lv3: {
+        "Team Size": 14,
+        "Team Recharge": 5600,
+        "Number of Investors": 7,
+        "Purchase Commission": 620
+      }
+    };
+
+    let currentLevel = 'lv1';
+    let lastViewOpen = false;
+    let lastRechargeOpen = false;
+
+    function loadLevel(level, btn) {
+      currentLevel = level;
+      lastViewOpen = false;
+      lastRechargeOpen = false;
+
+      document.querySelectorAll('.tab-btns .btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const infoContainer = document.getElementById('info-cards');
+      const data = levelData[level];
+      infoContainer.innerHTML = '';
+
+      for (let key in data) {
+        infoContainer.innerHTML += `
+          <div class="col-6">
+            <div class="info-box">
+              <div class="fw-bold">${data[key]}</div>
+              <div class="small">${key}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      // Update button labels
+      document.getElementById('view-btn').textContent = `View ${level.toUpperCase()}`;
+      document.getElementById('recharge-btn').textContent = `Subordinate Recharge ${level.toUpperCase()}`;
+
+      // Hide both sections when tab changes
+      document.getElementById('viewSection').style.display = 'none';
+      document.getElementById('rechargeSection').style.display = 'none';
+    }
+
+    // View Button Click
+    document.getElementById('view-btn').addEventListener('click', () => {
+      const section = document.getElementById('viewSection');
+      if (lastViewOpen) {
+        section.style.display = 'none';
+        lastViewOpen = false;
+        return;
+      }
+
+      const data = levelData[currentLevel];
+      let html = `<h6 class="mb-3">Details of ${currentLevel.toUpperCase()}</h6><ul class="list-group">`;
+      for (let key in data) {
+        html += `<li class="list-group-item d-flex justify-content-between"><strong>${key}</strong><span>${data[key]}</span></li>`;
+      }
+      html += `</ul>`;
+
+      section.innerHTML = html;
+      section.style.display = 'block';
+      lastViewOpen = true;
+
+      // Hide recharge section if open
+      document.getElementById('rechargeSection').style.display = 'none';
+      lastRechargeOpen = false;
+    });
+
+    // Recharge Button Click
+    document.getElementById('recharge-btn').addEventListener('click', () => {
+      const section = document.getElementById('rechargeSection');
+      if (lastRechargeOpen) {
+        section.style.display = 'none';
+        lastRechargeOpen = false;
+        return;
+      }
+
+      const html = `
+        <h6 class="mb-3">Recharge Subordinates - ${currentLevel.toUpperCase()}</h6>
+        <input type="number" class="form-control mb-3" placeholder="Enter amount">
+        <button class="btn btn-success w-100">Recharge Now</button>
+      `;
+      section.innerHTML = html;
+      section.style.display = 'block';
+      lastRechargeOpen = true;
+
+      // Hide view section if open
+      document.getElementById('viewSection').style.display = 'none';
+      lastViewOpen = false;
+    });
+
+    // Load default level
+    loadLevel('lv1', document.querySelector('.tab-btns .btn.active'));
+  </script>
+</body>
+</html>
